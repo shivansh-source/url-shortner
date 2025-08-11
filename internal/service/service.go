@@ -3,7 +3,8 @@ package service
 import (
 	"crypto/sha1"
 	"encoding/base64"
-	"urlshortener/internal/datastore"
+
+	"github.com/shivansh/url-shortner/internal/datastore"
 )
 
 type URLService struct {

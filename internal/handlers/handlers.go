@@ -3,7 +3,7 @@ package handlers
 import (
 	"encoding/json"
 	"net/http"
-	"urlshortener/internal/service"
+	"github.com/shivansh/url-shortner/internal/service"
 )
 
 type Handler struct {

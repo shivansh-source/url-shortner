@@ -3,9 +3,11 @@ package main
 import (
 	"log"
 	"net/http"
-	"urlshortener/internal/datastore"
-	"urlshortener/internal/handlers"
-	"urlshortener/internal/service"
+
+	"github.com/shivansh/url-shortner/internal/datastore"
+
+	"github.com/shivansh/url-shortner/internal/handlers"
+	"github.com/shivansh/url-shortner/internal/service"
 )
 
 func main() {
